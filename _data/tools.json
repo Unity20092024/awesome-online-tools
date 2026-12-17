@@ -2160,5 +2160,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "FocusedSolved",
+    "url": "https://focusedsolved.com",
+    "description": "Free Pomodoro and focus timer with 25-minute sessions, breaks and on-device task tracking, no signup required.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]

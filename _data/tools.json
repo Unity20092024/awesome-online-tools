@@ -1824,5 +1824,13 @@
     "name": "SabMuft",
     "pricing": "Free",
     "url": "https://sabmuft.in/"
-  }
+  },
+  {
+    "name": "HoursSolved",
+    "url": "https://hourssolved.com/",
+    "description": "Free work hours and time card calculator for regular hours, overtime, breaks, and estimated gross pay, with no signup required.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+    
 ]
